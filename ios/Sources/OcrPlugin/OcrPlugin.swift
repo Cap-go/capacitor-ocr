@@ -3,7 +3,7 @@ import Foundation
 
 @objc(OcrPlugin)
 public class OcrPlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
 
     public let identifier = "OcrPlugin"
     public let jsName = "Ocr"
