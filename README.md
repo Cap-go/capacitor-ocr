@@ -268,8 +268,6 @@ Key differences to note when migrating:
 
 The `example-app/` folder is linked via `file:..` and provides an interactive test harness for validating native OCR wiring during development.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -279,6 +277,8 @@ The `example-app/` folder is linked via `file:..` and provides an interactive te
 - [`@capgo/capacitor-document-scanner`](https://github.com/Cap-go/capacitor-document-scanner) ([docs](https://capgo.app/docs/plugins/document-scanner/)) — Pair document page capture (`capacitor-document-scanner`) with offline on-device text recognition (`capacitor-ocr`) to turn scanned pages into searchable text.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
