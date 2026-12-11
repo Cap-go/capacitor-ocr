@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-ocr</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-ocr</h1>
+      <p class="lead">Offline on-device OCR powered by Apple Vision on iOS and Google ML Kit on Android.</p>
+
+      <label for="image-input">Select an image for OCR</label>
+      <input id="image-input" type="file" accept="image/*" />
+
+      <label for="recognition-level">Recognition level (iOS)</label>
+      <select id="recognition-level">
+        <option value="accurate" selected>accurate</option>
+        <option value="fast">fast</option>
+      </select>
+
+      <label for="script-select">Script (Android)</label>
+      <select id="script-select">
+        <option value="latin" selected>latin</option>
+        <option value="chinese">chinese</option>
+        <option value="devanagari">devanagari</option>
+        <option value="japanese">japanese</option>
+        <option value="korean">korean</option>
+      </select>
+
+      <div class="actions">
+        <button id="run-ocr">Recognize text</button>
+        <button id="check-supported">Is supported</button>
+        <button id="get-languages">Supported languages</button>
+        <button id="get-version">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Select an image or press a button to test OCR.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
