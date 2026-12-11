@@ -270,6 +270,16 @@ The `example-app/` folder is linked via `file:..` and provides an interactive te
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/camera-preview`](https://github.com/Cap-go/capacitor-camera-preview) ([docs](https://capgo.app/docs/plugins/camera-preview/)) — Offline on-device OCR text recognition (Apple Vision / Google ML Kit) on captured or existing images. Pairs directly with `capacitor-document-scanner` or `capacitor-camera-preview` to extract text from scanned pages or captured photos.
+- [`@capgo/capacitor-document-scanner`](https://github.com/Cap-go/capacitor-document-scanner) ([docs](https://capgo.app/docs/plugins/document-scanner/)) — Pair document page capture (`capacitor-document-scanner`) with offline on-device text recognition (`capacitor-ocr`) to turn scanned pages into searchable text.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`recognizeText(...)`](#recognizetext)
